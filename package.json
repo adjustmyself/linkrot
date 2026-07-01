@@ -1,0 +1,13 @@
+{
+  "name": "linkrot",
+  "version": "1.0.0",
+  "description": "整站失效連結檢測 CLI (零依賴) — crawl a website and find broken links",
+  "type": "module",
+  "bin": { "linkrot": "linkrot.js" },
+  "scripts": {
+    "start": "node linkrot.js"
+  },
+  "keywords": ["broken-link-checker", "link-rot", "crawler", "dead-links", "cli"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

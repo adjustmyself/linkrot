@@ -1,0 +1,13 @@
+# 產生的報告
+report_*.html
+*.report.html
+
+# Node
+node_modules/
+npm-debug.log*
+
+# 編輯器 / 系統
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
